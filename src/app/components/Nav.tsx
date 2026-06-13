@@ -2,7 +2,7 @@ import Image from "next/image";
 import { site } from "../site";
 
 const links = [
-  { href: "#problem", label: "Why Armory Intel" },
+  { href: "#problem", label: "Why" },
   { href: "#features", label: "Features" },
   { href: "#custody", label: "Chain of custody" },
   { href: "#security", label: "Security" },
@@ -10,38 +10,38 @@ const links = [
 
 export default function Nav() {
   return (
-    <header className="sticky top-0 z-50 border-t-2 border-primary-bright border-b border-white/10 bg-navy/85 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <a href="#top" className="flex items-center gap-2.5">
+    <header className="sticky top-0 z-50 bg-navy/95 backdrop-blur-sm">
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-5">
+        <a href="#top" className="flex items-center gap-3">
           <Image
-            src="/logo-full.png"
+            src="/logo-emblem.png"
             alt="Armory Intel"
-            width={1254}
-            height={1254}
-            className="h-10 w-10 rounded-md object-cover"
+            width={410}
+            height={494}
+            className="h-11 w-auto"
             priority
           />
-          <span className="text-[15px] font-semibold tracking-tight text-white">
+          <span className="text-lg font-semibold tracking-tight text-white">
             Armory Intel
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-navy-foreground/75 transition-colors hover:text-white"
+              className="text-sm font-medium text-navy-foreground/70 transition-colors hover:text-white"
             >
               {l.label}
             </a>
           ))}
         </nav>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-1">
           <a
             href={site.signInUrl}
-            className="hidden rounded-lg px-3.5 py-2 text-sm font-medium text-navy-foreground/85 transition-colors hover:text-white sm:block"
+            className="hidden rounded-md px-4 py-2 text-sm font-medium text-navy-foreground/85 transition-colors hover:text-white sm:block"
           >
             Sign in
           </a>
@@ -49,12 +49,13 @@ export default function Nav() {
             href={site.demoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md bg-white px-4 py-2 text-sm font-semibold text-navy transition-colors hover:bg-white/90"
+            className="rounded-md bg-primary-bright px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-primary"
           >
             Book a demo
           </a>
         </div>
       </div>
+      <div className="h-px bg-white/10" />
     </header>
   );
 }

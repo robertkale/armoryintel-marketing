@@ -1,6 +1,6 @@
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { site } from "../site";
-import BrowserFrame from "./BrowserFrame";
 
 const proof = [
   "Replaces spreadsheets & paper logs",
@@ -8,10 +8,14 @@ const proof = [
   "Built for CJIS-minded agencies",
 ];
 
+// Keeps the top-right (where the dashboard data lives) crisp and dissolves the
+// lower-left + far edges into the navy — no browser frame.
+const fadeMask =
+  "radial-gradient(125% 130% at 72% 26%, #000 58%, transparent 100%)";
+
 export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-navy text-white">
-      {/* blueprint column guides — subtle, technical, not a glow blob */}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 opacity-[0.06]"
@@ -22,8 +26,8 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative mx-auto max-w-6xl px-5 pt-20 pb-16 sm:pt-24 sm:pb-24">
-        <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_1fr]">
+      <div className="relative mx-auto max-w-6xl px-5 pt-20 pb-20 sm:pt-24 sm:pb-28">
+        <div className="grid items-center gap-12 lg:grid-cols-[0.92fr_1.08fr]">
           <div>
             <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-navy-foreground/70">
               <span className="text-primary-bright">▍</span>
@@ -61,7 +65,7 @@ export default function Hero() {
               </a>
             </div>
 
-            <ul className="mt-10 grid gap-y-2 border-t border-white/10 pt-6 font-mono text-[13px] text-navy-foreground/70 sm:grid-cols-1">
+            <ul className="mt-10 grid gap-y-2 border-t border-white/10 pt-6 font-mono text-[13px] text-navy-foreground/70">
               {proof.map((p, i) => (
                 <li key={p} className="flex items-center gap-3">
                   <span className="text-primary-bright">
@@ -73,13 +77,23 @@ export default function Hero() {
             </ul>
           </div>
 
-          <BrowserFrame
-            src="/screens/dashboard.png"
-            alt="Armory Intel dashboard showing inventory totals, qualification compliance, and recent activity for a police department"
-            width={3260}
-            height={1896}
-            priority
-          />
+          <div className="relative">
+            <Image
+              src="/screens/dashboard.png"
+              alt="Armory Intel dashboard showing inventory totals, qualification compliance, and recent activity for a police department"
+              width={3260}
+              height={1896}
+              priority
+              sizes="(max-width: 1024px) 100vw, 800px"
+              className="h-auto w-full max-w-none lg:w-[132%]"
+              style={{
+                WebkitMaskImage: fadeMask,
+                maskImage: fadeMask,
+                WebkitMaskRepeat: "no-repeat",
+                maskRepeat: "no-repeat",
+              }}
+            />
+          </div>
         </div>
       </div>
     </section>
