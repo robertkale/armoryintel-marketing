@@ -19,18 +19,15 @@ export default function BrowserFrame({
 }) {
   return (
     <div
-      className={`overflow-hidden rounded-2xl border border-white/10 bg-navy shadow-2xl shadow-black/40 ring-1 ring-black/5 ${className}`}
+      className={`overflow-hidden rounded-md border border-navy-border/60 bg-navy ${className}`}
     >
-      {/* window chrome */}
-      <div className="flex items-center gap-2 border-b border-white/10 bg-navy-accent px-4 py-2.5">
-        <div className="flex gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-          <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-          <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-        </div>
-        <div className="ml-2 rounded-md bg-white/5 px-2.5 py-1 text-[11px] font-medium text-navy-foreground/60 ring-1 ring-white/10">
+      {/* technical caption bar — no traffic-light dots */}
+      <div className="flex items-center justify-between border-b border-white/10 bg-navy-accent px-4 py-2 font-mono text-[11px] tracking-wide text-navy-foreground/55">
+        <span className="flex items-center gap-2">
+          <span className="inline-block h-2 w-2 bg-primary-bright" />
           app.armoryintel.co
-        </div>
+        </span>
+        <span className="hidden sm:inline">SECURE · TLS</span>
       </div>
       <Image
         src={src}

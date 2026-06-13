@@ -1,68 +1,66 @@
-import { MapPin, PenLine, RotateCcw, FileCheck2 } from "lucide-react";
+import SectionHeader from "./SectionHeader";
 
 const steps = [
   {
-    icon: PenLine,
     step: "01",
     title: "Issue",
-    body: "Scan the asset, pick the officer, capture condition and a signature. The item flips to “checked out” instantly.",
+    body: "Scan the asset, pick the officer, capture condition and a signature. The item flips to checked-out instantly.",
   },
   {
-    icon: MapPin,
     step: "02",
     title: "Track",
     body: "Issue location is GPS-stamped and the assignment shows on the dashboard. You always know who holds what, right now.",
   },
   {
-    icon: RotateCcw,
     step: "03",
     title: "Return",
     body: "On check-in, record condition and location again. Any change between issue and return is captured automatically.",
   },
   {
-    icon: FileCheck2,
     step: "04",
     title: "Prove it",
-    body: "Every step is written to an immutable audit log. Pull a chain-of-custody report for any item, any time.",
+    body: "Every step is written to the audit log. Pull a chain-of-custody report for any item, any time.",
   },
 ];
 
 export default function Custody() {
   return (
-    <section id="custody" className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
-      <div className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wider text-primary">
-          Chain of custody
-        </p>
-        <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
-          A defensible record behind every asset
-        </h2>
-        <p className="mt-4 text-lg leading-relaxed text-slate-600">
-          From the moment an item is issued to the moment it&apos;s returned, Armory
-          Intel keeps a complete, time-stamped history—so the answer to “where
-          was this and who had it?” is always one search away.
-        </p>
-      </div>
-
-      <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {steps.map((s) => (
-          <div key={s.step} className="relative rounded-2xl border border-slate-200 bg-white p-6">
-            <div className="flex items-center justify-between">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-navy text-white">
-                <s.icon className="h-5 w-5" />
-              </div>
-              <span className="font-mono text-xs font-semibold text-slate-300">
-                {s.step}
-              </span>
-            </div>
-            <h3 className="mt-4 text-lg font-semibold text-slate-900">
-              {s.title}
-            </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600">
-              {s.body}
-            </p>
+    <section id="custody" className="border-t border-hairline bg-navy text-white">
+      <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+        <div className="max-w-2xl">
+          <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-primary-bright">
+            <span>04</span>
+            <span className="h-px w-6 bg-primary-bright/40" />
+            <span className="text-navy-foreground/60">Chain of custody</span>
           </div>
-        ))}
+          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
+            A defensible record behind every asset
+          </h2>
+          <p className="mt-4 text-lg leading-relaxed text-navy-foreground/70">
+            From the moment an item is issued to the moment it&apos;s returned,
+            Armory Intel keeps a complete, time-stamped history—so the answer to
+            &ldquo;where was this and who had it?&rdquo; is always one search away.
+          </p>
+        </div>
+
+        <div className="mt-14 grid border-l border-white/10 sm:grid-cols-2 lg:grid-cols-4">
+          {steps.map((s) => (
+            <div
+              key={s.step}
+              className="border-r border-b border-white/10 p-7 first:border-t sm:border-b-0"
+            >
+              <div className="font-mono text-2xl font-semibold text-primary-bright">
+                {s.step}
+              </div>
+              <h3 className="mt-4 text-lg font-semibold tracking-tight">
+                {s.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-navy-foreground/65">
+                {s.body}
+              </p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

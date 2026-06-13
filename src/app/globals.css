@@ -9,26 +9,29 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
+  --color-hairline: var(--hairline);
 
-  /* Brand — ported from the Armory Intel app */
-  --color-primary: oklch(0.5 0.24 275);
+  /* Accent — steel blue, drawn from the Armory Intel shield (not the app's violet) */
+  --color-primary: oklch(0.52 0.16 252);
   --color-primary-foreground: oklch(0.99 0 0);
-  --color-primary-bright: oklch(0.58 0.22 275);
+  --color-primary-bright: oklch(0.64 0.17 250);
 
-  --color-navy: oklch(0.19 0.04 275);
-  --color-navy-foreground: oklch(0.9 0.01 275);
-  --color-navy-accent: oklch(0.26 0.05 275);
-  --color-navy-border: oklch(0.28 0.04 275);
+  /* Deep steel navy */
+  --color-navy: oklch(0.17 0.03 258);
+  --color-navy-foreground: oklch(0.9 0.012 258);
+  --color-navy-accent: oklch(0.24 0.04 258);
+  --color-navy-border: oklch(0.32 0.035 258);
 
-  --radius: 0.75rem;
+  --radius: 0.5rem;
 }
 
 :root {
-  --background: oklch(0.985 0.003 275);
-  --foreground: oklch(0.14 0.005 275);
-  --muted: oklch(0.965 0.005 275);
-  --muted-foreground: oklch(0.46 0.02 275);
-  --border: oklch(0.92 0.006 275);
+  --background: oklch(0.99 0.003 255);
+  --foreground: oklch(0.16 0.02 260);
+  --muted: oklch(0.965 0.005 255);
+  --muted-foreground: oklch(0.45 0.02 258);
+  --border: oklch(0.9 0.008 255);
+  --hairline: oklch(0.89 0.01 255);
 }
 
 * {
@@ -48,5 +51,5 @@ body {
 }
 
 ::selection {
-  background: oklch(0.5 0.24 275 / 0.2);
+  background: oklch(0.52 0.16 252 / 0.18);
 }

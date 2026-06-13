@@ -1,4 +1,5 @@
 import { Lock, Fingerprint, Users, Database } from "lucide-react";
+import SectionHeader from "./SectionHeader";
 
 const items = [
   {
@@ -25,39 +26,35 @@ const items = [
 
 export default function Security() {
   return (
-    <section id="security" className="bg-slate-50 py-20 sm:py-28">
-      <div className="mx-auto max-w-6xl px-5">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-wider text-primary">
-              Security & compliance
-            </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">
-              Built to the standard law enforcement is held to
-            </h2>
-            <p className="mt-4 text-lg leading-relaxed text-slate-600">
-              Sensitive records demand more than a shared file. Armory Intel
-              treats access, isolation, and auditability as the foundation—not
-              an add-on.
-            </p>
-          </div>
+    <section id="security" className="border-t border-hairline">
+      <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+        <SectionHeader
+          index="05"
+          eyebrow="Security & compliance"
+          title="Built to the standard law enforcement is held to"
+          intro="Sensitive records demand more than a shared file. Access, isolation, and auditability are the foundation here—not an add-on."
+        />
 
-          <div className="grid gap-4 sm:grid-cols-2">
-            {items.map((i) => (
-              <div
-                key={i.title}
-                className="rounded-2xl border border-slate-200 bg-white p-5"
-              >
-                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-violet-50 text-primary">
-                  <i.icon className="h-5 w-5" />
-                </div>
-                <h3 className="mt-3 font-semibold text-slate-900">{i.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+        <div className="mt-14 grid border-l border-t border-hairline sm:grid-cols-2">
+          {items.map((i) => (
+            <div
+              key={i.title}
+              className="flex gap-4 border-r border-b border-hairline p-7"
+            >
+              <i.icon
+                className="mt-0.5 h-5 w-5 shrink-0 text-primary"
+                strokeWidth={1.5}
+              />
+              <div>
+                <h3 className="font-semibold tracking-tight text-foreground">
+                  {i.title}
+                </h3>
+                <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
                   {i.body}
                 </p>
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
