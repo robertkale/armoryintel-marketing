@@ -1,7 +1,7 @@
 ---
 title: "feat: Public user documentation at /docs with Fumadocs"
 type: feat
-status: active
+status: completed
 date: 2026-06-14
 ---
 
