@@ -34,7 +34,7 @@ export default function Hero() {
               For police &amp; sheriff&apos;s departments
             </div>
 
-            <h1 className="mt-6 text-4xl font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[3.4rem]">
+            <h1 className="mt-6 font-display text-4xl font-semibold leading-[1.04] tracking-tight sm:text-5xl lg:text-[3.4rem]">
               Your armory belongs in a system of record.
               <span className="mt-2 block text-navy-foreground/55">
                 Not a spreadsheet.
@@ -65,9 +65,9 @@ export default function Hero() {
               </a>
             </div>
 
-            <ul className="mt-10 grid gap-y-2 border-t border-white/10 pt-6 font-mono text-[13px] text-navy-foreground/70">
+            <ul className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-2 border-t border-white/10 pt-6 font-mono text-[13px] text-navy-foreground/70">
               {proof.map((p, i) => (
-                <li key={p} className="flex items-center gap-3">
+                <li key={p} className="flex items-center gap-2.5">
                   <span className="text-primary-bright">
                     {String(i + 1).padStart(2, "0")}
                   </span>

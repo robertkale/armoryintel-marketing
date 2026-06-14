@@ -19,7 +19,7 @@ export default function CTA() {
             <div className="font-mono text-xs uppercase tracking-[0.2em] text-primary-bright">
               Get started
             </div>
-            <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
+            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
               Retire the armory spreadsheet
             </h2>
             <p className="mt-4 leading-relaxed text-navy-foreground/70">

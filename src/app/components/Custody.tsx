@@ -33,7 +33,7 @@ export default function Custody() {
             <span className="h-px w-6 bg-primary-bright/40" />
             <span className="text-navy-foreground/60">Chain of custody</span>
           </div>
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
+          <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
             A defensible record behind every asset
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-navy-foreground/70">
