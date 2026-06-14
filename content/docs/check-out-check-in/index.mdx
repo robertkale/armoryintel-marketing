@@ -1,0 +1,51 @@
+---
+title: Checking out an item
+description: Issue an item to an officer and start a chain-of-custody record.
+---
+
+import { Step, Steps } from 'fumadocs-ui/components/steps';
+import { Callout } from 'fumadocs-ui/components/callout';
+
+A **checkout** issues an item to an officer temporarily — for a shift, a detail,
+or a range day — and is expected back. Every checkout starts a chain-of-custody
+record.
+
+<Callout title="Checkout vs. assignment">
+Use a **checkout** for temporary issuance. For a primary duty weapon issued
+long-term, use an **assignment** instead (see [Assigning equipment](/docs/personnel/assigning-equipment)).
+</Callout>
+
+<Steps>
+
+<Step>
+### Start a new checkout
+
+From **Check Out**, select **New checkout** and choose the item being issued —
+for example, a *Glock 17 (#A4471)*.
+</Step>
+
+<Step>
+### Select the officer and purpose
+
+Pick the receiving officer (e.g., *Cpl. Jordan Bishop #081*) and record the
+**purpose** of the checkout (patrol shift, training, range day, etc.).
+</Step>
+
+<Step>
+### Record condition and signature
+
+Note the item's **condition at checkout** and capture the officer's **digital
+signature**. Location can be captured as well, creating a precise record of when
+and where the item left the armory.
+</Step>
+
+<Step>
+### Confirm
+
+Confirm the checkout. The item's status changes to **Checked out** and it appears
+under **Active checkouts**.
+</Step>
+
+</Steps>
+
+When the item comes back, see [Checking in an item](/docs/check-out-check-in/checking-in).

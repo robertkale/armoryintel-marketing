@@ -1,0 +1,44 @@
+---
+title: Recording a qualification
+description: Add a qualification record for an officer and keep their compliance status current.
+---
+
+import { Step, Steps } from 'fumadocs-ui/components/steps';
+import { Callout } from 'fumadocs-ui/components/callout';
+
+When an officer passes a qualification, record it so their compliance status
+updates and future expiration warnings are tracked.
+
+<Steps>
+
+<Step>
+### Open the officer
+
+From **Personnel**, open the officer's profile — for example, *Cpl. Jordan
+Bishop #081* — or start from the **Qualifications** section.
+</Step>
+
+<Step>
+### Add the qualification
+
+Select **Record qualification** and choose the qualification type (e.g., *Duty
+Handgun Qualification*). Enter the details:
+
+- **Date passed**
+- **Score** (optional)
+- **Instructor** (optional)
+</Step>
+
+<Step>
+### Save
+
+Save the record. The expiration date is calculated from the qualification type's
+validity period, and the officer's compliance status updates automatically.
+</Step>
+
+</Steps>
+
+<Callout>
+To extend an existing qualification rather than create a new one, use **Renew**
+on the qualification record. See [Renewals & expiration warnings](/docs/qualifications/renewals).
+</Callout>

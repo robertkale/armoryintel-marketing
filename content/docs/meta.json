@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "index",
+    "getting-started",
+    "inventory",
+    "personnel",
+    "qualifications",
+    "check-out-check-in",
+    "maintenance",
+    "reports",
+    "settings",
+    "accounts-roles"
+  ]
+}

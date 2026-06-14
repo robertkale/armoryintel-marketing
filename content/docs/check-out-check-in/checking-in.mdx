@@ -1,0 +1,37 @@
+---
+title: Checking in an item
+description: Return a checked-out item and close out its chain-of-custody record.
+---
+
+import { Step, Steps } from 'fumadocs-ui/components/steps';
+
+Checking in records the return of an item and closes that leg of its
+chain-of-custody record.
+
+<Steps>
+
+<Step>
+### Find the active checkout
+
+From **Check Out**, open the **Active checkouts** tab and find the item being
+returned — for example, the *Glock 17 (#A4471)* issued to *Cpl. Jordan Bishop*.
+</Step>
+
+<Step>
+### Record condition on return
+
+Note the item's **condition at check-in** and add any condition notes. This is
+compared against the condition recorded at checkout, so any change is captured.
+</Step>
+
+<Step>
+### Capture signature and confirm
+
+Capture the returning officer's **digital signature** and confirm. The item's
+status returns to **Available** and the return is logged with a timestamp.
+</Step>
+
+</Steps>
+
+Returned items move to the **Recent returns** tab, where you can review condition
+in and out for each one.
