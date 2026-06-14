@@ -1,23 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
-import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-// Display face for headlines — a tighter grotesk with more identity than Geist.
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
+import "../globals.css";
+import { fontVariables } from "../fonts";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://armoryintel.co"),
@@ -35,16 +18,12 @@ export const metadata: Metadata = {
   icons: { icon: "/icon.png" },
 };
 
-export default function RootLayout({
+export default function MarketingLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${spaceGrotesk.variable}`}
-      >
-        {children}
-      </body>
+      <body className={fontVariables}>{children}</body>
     </html>
   );
 }

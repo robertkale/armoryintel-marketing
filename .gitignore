@@ -27,5 +27,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 
+# fumadocs generated source
+.source
+
 # vercel
 .vercel

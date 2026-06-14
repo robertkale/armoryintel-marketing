@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+
+/* Body / mono fonts shared with the marketing site */
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+/* Brand accent — steel-blue, matching the marketing site (not Fumadocs' default) */
+:root {
+  --color-fd-primary: oklch(0.52 0.16 252);
+  --color-fd-ring: oklch(0.52 0.16 252);
+}
+
+.dark {
+  --color-fd-primary: oklch(0.64 0.17 250);
+  --color-fd-ring: oklch(0.64 0.17 250);
+}
+
+/* Space Grotesk headings, matching the marketing headline treatment */
+#nd-page h1,
+#nd-page h2,
+#nd-page h3,
+#nd-page h4 {
+  font-family: var(--font-space-grotesk), var(--font-geist-sans), ui-sans-serif,
+    system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}

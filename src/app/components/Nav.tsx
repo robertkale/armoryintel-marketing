@@ -6,6 +6,7 @@ const links = [
   { href: "#features", label: "Features" },
   { href: "#custody", label: "Chain of custody" },
   { href: "#security", label: "Security" },
+  { href: "/docs", label: "Docs" },
 ];
 
 export default function Nav() {

@@ -23,6 +23,9 @@ export default function Footer() {
           <a href="#security" className="transition-colors hover:text-white">
             Security
           </a>
+          <a href="/docs" className="transition-colors hover:text-white">
+            Docs
+          </a>
           <a href={site.signInUrl} className="transition-colors hover:text-white">
             Sign in
           </a>
