@@ -3,8 +3,34 @@ title: Logging maintenance
 description: Record maintenance performed on an item.
 ---
 
-import { Callout } from 'fumadocs-ui/components/callout';
+import { Step, Steps } from 'fumadocs-ui/components/steps';
 
-<Callout title="Coming soon">
-This page is being written. In the meantime, the [Getting started](/docs/getting-started/core-concepts) guide covers the core concepts.
-</Callout>
+When service is performed, log it so the item's history is complete and its next
+due date is recalculated.
+
+<Steps>
+
+<Step>
+### Open the item
+
+From inventory, open the item that was serviced.
+</Step>
+
+<Step>
+### Log the maintenance
+
+Select **Log maintenance** and record the **maintenance type**, **date performed**,
+**technician**, and any **notes**.
+</Step>
+
+<Step>
+### Save
+
+Save the log. The item's maintenance clock resets, so its next *due* date is
+calculated from this service.
+</Step>
+
+</Steps>
+
+While an item is out for service, set its **status** to *Maintenance* so it isn't
+issued in the meantime.

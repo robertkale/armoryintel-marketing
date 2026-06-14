@@ -5,6 +5,24 @@ description: Define service intervals and let the system flag what's due or over
 
 import { Callout } from 'fumadocs-ui/components/callout';
 
-<Callout title="Coming soon">
-This page is being written. In the meantime, the [Getting started](/docs/getting-started/core-concepts) guide covers the core concepts.
+Armory Intel tracks preventive maintenance so nothing fires on a range day it
+shouldn't.
+
+## Maintenance types
+
+An Admin defines **maintenance types** under **Settings → Maintenance** — for
+example, *Quarterly function check* or *Annual service* — each with an **interval**
+(in months) and the categories or weapon types it applies to.
+
+## Due & overdue
+
+From each item's last service and its interval, Armory Intel flags items as **due
+soon** or **overdue**. These appear on the dashboard (e.g., *Daniel Defense DDM4 V7
+— Quarterly Function Check — 28d overdue*) and feed the maintenance report.
+
+<Callout>
+Recipients for maintenance reminders are configured under **Settings →
+Notifications**, so the right people hear about service before it's late.
 </Callout>
+
+Next: [Logging maintenance](/docs/maintenance/logging-maintenance).

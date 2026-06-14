@@ -1,10 +1,43 @@
 ---
 title: Adding & editing officers
-description: Add officers to the roster and keep their details up to date.
+description: Add officers to the roster and keep their details current.
 ---
 
+import { Step, Steps } from 'fumadocs-ui/components/steps';
 import { Callout } from 'fumadocs-ui/components/callout';
 
-<Callout title="Coming soon">
-This page is being written. In the meantime, the [Getting started](/docs/getting-started/core-concepts) guide covers the core concepts.
+Add officers individually, or import your whole roster at once with
+[Bulk import](/docs/inventory/bulk-import).
+
+<Steps>
+
+<Step>
+### Add an officer
+
+From **Personnel**, select **Add officer** and enter their details:
+
+- **Name** and **badge number**
+- **Rank** and **unit**
+- **Phone** and **email** (optional)
+- **Photo** (optional)
+</Step>
+
+<Step>
+### Save
+
+Save the officer. They appear on the roster immediately and can be assigned
+equipment or recorded against qualifications.
+</Step>
+
+</Steps>
+
+## Editing and status
+
+Open an officer and select **Edit** to update their details. When someone leaves or
+transfers, mark them **inactive** rather than deleting them — this preserves their
+assignment and qualification history for the record.
+
+<Callout>
+Ranks and units come from lists your Admin manages under **Settings → Organization**,
+so the roster stays consistent.
 </Callout>

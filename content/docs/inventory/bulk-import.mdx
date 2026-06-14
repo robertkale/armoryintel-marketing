@@ -1,10 +1,47 @@
 ---
 title: Bulk import
-description: Add many items at once from a CSV file.
+description: Add many items to inventory at once from a CSV file.
 ---
 
+import { Step, Steps } from 'fumadocs-ui/components/steps';
 import { Callout } from 'fumadocs-ui/components/callout';
 
-<Callout title="Coming soon">
-This page is being written. In the meantime, the [Getting started](/docs/getting-started/core-concepts) guide covers the core concepts.
+When you're setting up Armory Intel or onboarding a large batch of gear, import
+your inventory from a spreadsheet instead of adding items one by one.
+
+<Steps>
+
+<Step>
+### Open the importer
+
+From **Inventory**, select **Import**. Choose the category you're importing
+(Firearms, Equipment, Vehicles, or Ammo) so the columns match.
+</Step>
+
+<Step>
+### Prepare your CSV
+
+Download the template and fill in one row per item — make, model, serial number,
+condition, and the category-specific fields. Keep serial numbers unique.
+</Step>
+
+<Step>
+### Upload and review
+
+Upload the file. Armory Intel shows a preview of what will be created so you can
+catch problems before anything is saved.
+</Step>
+
+<Step>
+### Confirm
+
+Confirm the import. All items are created as **Available** and appear in inventory
+immediately.
+</Step>
+
+</Steps>
+
+<Callout>
+Imported the wrong file? A bulk import can be undone right after it runs, so you
+can correct the spreadsheet and try again.
 </Callout>
