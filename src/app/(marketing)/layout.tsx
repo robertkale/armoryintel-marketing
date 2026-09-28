@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Armory Intel",
     type: "website",
   },
-  icons: { icon: "/icon.png" },
+  icons: { icon: "/icon.png", apple: "/apple-icon.png" },
 };
 
 export default function MarketingLayout({
