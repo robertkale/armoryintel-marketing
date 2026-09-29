@@ -1,5 +1,6 @@
 import Nav from "@/app/components/Nav";
 import Hero from "@/app/components/Hero";
+import Video from "@/app/components/Video";
 import Problem from "@/app/components/Problem";
 import Features from "@/app/components/Features";
 import Gallery from "@/app/components/Gallery";
@@ -14,6 +15,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <Video />
         <Problem />
         <Features />
         <Gallery />
