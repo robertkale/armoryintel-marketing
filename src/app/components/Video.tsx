@@ -141,15 +141,13 @@ export default function Video() {
 
         <div
           ref={containerRef}
-          onPointerMove={(e) => e.pointerType === "mouse" && wake()}
-          onPointerLeave={() => setActive(false)}
           onKeyDown={onKeyDown}
           onFocus={wake}
           className={`group relative overflow-hidden bg-black ${
             fullscreen
               ? "flex items-center"
               : "rounded-lg border border-white/10 shadow-2xl"
-          } ${showControls ? "" : "cursor-none"}`}
+          }`}
         >
           <video
             ref={videoRef}
@@ -184,7 +182,9 @@ export default function Video() {
             <div
               aria-hidden
               className={`pointer-events-none absolute inset-x-0 flex justify-center px-6 transition-[bottom] duration-200 ${
-                showControls ? "bottom-16 sm:bottom-20" : "bottom-4 sm:bottom-6"
+                showControls
+                  ? "bottom-16 sm:bottom-20"
+                  : "bottom-4 group-hover:bottom-16 sm:bottom-6 sm:group-hover:bottom-20"
               }`}
             >
               <span className="rounded bg-black/75 px-3 py-1 text-center text-sm leading-snug text-white sm:text-lg">
@@ -197,7 +197,7 @@ export default function Video() {
             className={`absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent px-3 pt-10 pb-2 transition-opacity duration-200 sm:px-4 ${
               showControls
                 ? "opacity-100"
-                : "pointer-events-none opacity-0 group-has-[:focus-visible]:pointer-events-auto group-has-[:focus-visible]:opacity-100"
+                : "pointer-events-none opacity-0 group-hover:pointer-events-auto group-hover:opacity-100 group-has-[:focus-visible]:pointer-events-auto group-has-[:focus-visible]:opacity-100"
             }`}
           >
             <input
