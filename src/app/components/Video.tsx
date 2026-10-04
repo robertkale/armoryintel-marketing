@@ -151,7 +151,7 @@ export default function Video() {
         >
           <video
             ref={videoRef}
-            src="/armory-intel.mp4"
+            src="/armory-video.mp4"
             autoPlay
             muted
             loop
