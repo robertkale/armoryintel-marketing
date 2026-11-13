@@ -10,10 +10,10 @@ export default function Footer() {
           alt="Armory Intel — Track. Manage. Protect."
           width={905}
           height={808}
-          className="h-28 w-auto"
+          className="h-24 w-auto"
         />
 
-        <nav className="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm text-navy-foreground/70">
+        <nav className="flex flex-wrap items-center gap-x-7 gap-y-2 text-[15px] text-navy-foreground/75">
           <a href="#features" className="transition-colors hover:text-white">
             Features
           </a>
@@ -38,7 +38,7 @@ export default function Footer() {
         </nav>
       </div>
 
-      <div className="mx-auto max-w-6xl px-5 pb-10 font-mono text-xs text-navy-foreground/45">
+      <div className="mx-auto max-w-6xl px-5 pb-10 text-sm text-navy-foreground/55">
         © {new Date().getFullYear()}{" "}
         Armory Intel · Armory &amp; equipment management for law enforcement
       </div>

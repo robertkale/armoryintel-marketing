@@ -129,15 +129,11 @@ export default function Video() {
   const showControls = active || !playing;
 
   return (
-    <section id="overview" className="border-t border-white/10 bg-navy text-white">
-      <div className="mx-auto max-w-5xl px-5 py-16 sm:py-20">
-        <div className="mb-8 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-primary-bright">
-          <span>▶</span>
-          <span className="h-px w-6 bg-primary-bright/40" />
-          <span className="text-navy-foreground/60">
-            See Armory Intel in under a minute
-          </span>
-        </div>
+    <section id="overview" className="bg-navy text-white">
+      <div className="mx-auto max-w-5xl px-5 pt-4 pb-20 sm:pb-28">
+        <h2 className="mb-6 text-lg font-semibold text-white">
+          See Armory Intel in under a minute
+        </h2>
 
         <div
           ref={containerRef}
@@ -227,7 +223,7 @@ export default function Video() {
               >
                 {muted ? <VolumeX className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
               </button>
-              <span className="ml-1 font-mono text-xs text-white/80 tabular-nums">
+              <span className="ml-1 font-mono text-sm text-white/85 tabular-nums">
                 {formatTime(time)} / {formatTime(duration)}
               </span>
               <div className="ml-auto flex items-center gap-1">

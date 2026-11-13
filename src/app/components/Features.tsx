@@ -1,83 +1,187 @@
-import {
-  Boxes,
-  ClipboardCheck,
-  GraduationCap,
-  Wrench,
-  ScrollText,
-  ShieldCheck,
-} from "lucide-react";
+"use client";
+
+import { useEffect, useState } from "react";
 import SectionHeader from "./SectionHeader";
+import { useInView } from "./useInView";
+import {
+  AuditVignette,
+  CheckoutVignette,
+  InventoryVignette,
+  MaintenanceVignette,
+  QualificationsVignette,
+} from "./Vignettes";
+
+const ADVANCE_MS = 8000;
 
 const features = [
   {
-    tag: "INV",
-    icon: Boxes,
+    id: "inventory",
     title: "Inventory tracking",
-    body: "Weapons, accessories, ammunition, equipment, and vehicles in one place—serial numbers, barcodes, condition, status, and ownership. Bulk-import straight from your spreadsheet.",
+    body: "Weapons, accessories, ammunition, equipment, and vehicles in one place, with serials, barcodes, condition, status, and ownership. Bulk-import straight from your spreadsheet.",
+    screen: "Inventory",
+    Vignette: InventoryVignette,
   },
   {
-    tag: "CHK",
-    icon: ClipboardCheck,
+    id: "checkout",
     title: "Check-out & check-in",
-    body: "Issue an asset in seconds and know exactly when it's due back. Condition, location, and signature captured on the way out and the way in, with supervisor authorization.",
+    body: "Scan, pick the officer, capture condition and a signature. Location and time are stamped on the way out and the way in, with supervisor authorization.",
+    screen: "Check Out",
+    Vignette: CheckoutVignette,
   },
   {
-    tag: "QUAL",
-    icon: GraduationCap,
+    id: "qualifications",
     title: "Qualification compliance",
-    body: "Track every officer's qualifications with validity periods. Automatic expiration warnings and missing-qualification detection get you ahead of lapses instead of behind them.",
+    body: "Every officer's qualifications with validity periods. Expiration warnings and missing-qualification detection get you ahead of lapses instead of behind them.",
+    screen: "Qualifications",
+    Vignette: QualificationsVignette,
   },
   {
-    tag: "MNT",
-    icon: Wrench,
+    id: "maintenance",
     title: "Maintenance scheduling",
-    body: "Define service intervals per item type. The system flags what's due and what's overdue, and keeps a full maintenance history on every item.",
+    body: "Set service intervals per item type by date or mileage. The system flags what's due and overdue and keeps a full maintenance history on every item.",
+    screen: "Maintenance",
+    Vignette: MaintenanceVignette,
   },
   {
-    tag: "AUD",
-    icon: ScrollText,
+    id: "audit",
     title: "Audit trail & reporting",
     body: "Every creation, assignment, checkout, and return logged with who, what, and when. Export chain-of-custody, inventory, qualification, and budget reports to Excel or PDF.",
-  },
-  {
-    tag: "SEC",
-    icon: ShieldCheck,
-    title: "Roles & access control",
-    body: "Admins, armorers, and viewers each see exactly what they should. Multi-factor auth, passkeys, and account lockout—sessions tighten the moment a role changes.",
+    screen: "Reports",
+    Vignette: AuditVignette,
   },
 ];
 
 export default function Features() {
+  const [active, setActive] = useState(0);
+  const [hovered, setHovered] = useState(false);
+  const [reducedMotion, setReducedMotion] = useState(false);
+  const [ref, inView] = useInView<HTMLDivElement>({ threshold: 0.4, once: false });
+
+  useEffect(() => {
+    const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setReducedMotion(query.matches);
+    const onChange = () => setReducedMotion(query.matches);
+    query.addEventListener("change", onChange);
+    return () => query.removeEventListener("change", onChange);
+  }, []);
+
+  const autoplay = !reducedMotion;
+  const paused = hovered || !inView;
+  const current = features[active];
+
+  function next() {
+    setActive((i) => (i + 1) % features.length);
+  }
+
   return (
-    <section id="features" className="border-t border-hairline bg-muted/40">
-      <div className="mx-auto max-w-6xl px-5 py-20 sm:py-28">
+    <section id="features" className="border-t border-hairline bg-muted/60">
+      <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
-          index="02"
           eyebrow="What you get"
           title="One system for the entire armory"
-          intro="Everything the armorer, the supervisor, and the auditor need—without the binders, the sign-out sheets, or the master spreadsheet."
+          intro="Everything the armorer, the supervisor, and the auditor need, without the binders, the sign-out sheets, or the master spreadsheet."
         />
 
-        <div className="mt-14 grid border-l border-t border-hairline sm:grid-cols-2 lg:grid-cols-3">
-          {features.map((f) => (
+        <div
+          ref={ref}
+          className="mt-14 grid gap-8 lg:mt-16 lg:grid-cols-[21rem_1fr] lg:gap-12"
+          onPointerEnter={() => setHovered(true)}
+          onPointerLeave={() => setHovered(false)}
+        >
+          <div
+            role="tablist"
+            aria-label="Product features"
+            aria-orientation="vertical"
+            className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 lg:mx-0 lg:flex-col lg:gap-0 lg:overflow-visible lg:px-0"
+          >
+            {features.map((f, i) => {
+              const selected = i === active;
+              return (
+                <button
+                  key={f.id}
+                  id={`tab-${f.id}`}
+                  role="tab"
+                  type="button"
+                  aria-selected={selected}
+                  aria-controls="feature-panel"
+                  onClick={() => setActive(i)}
+                  className={`group relative shrink-0 rounded-full border px-4 py-2 text-left text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary lg:rounded-none lg:border-0 lg:border-l-2 lg:px-6 lg:py-5 ${
+                    selected
+                      ? "border-foreground bg-foreground text-background lg:border-l-hairline lg:bg-transparent lg:text-foreground"
+                      : "border-hairline text-muted-foreground hover:text-foreground lg:border-l-hairline"
+                  }`}
+                >
+                  <span className="lg:text-lg">{f.title}</span>
+                  <span
+                    className={`hidden overflow-hidden text-base leading-relaxed font-normal text-muted-foreground transition-[grid-template-rows,opacity] duration-300 lg:grid ${
+                      selected ? "mt-2 grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                    }`}
+                  >
+                    <span className="min-h-0">{f.body}</span>
+                  </span>
+                  {selected ? (
+                    <span
+                      aria-hidden
+                      className="absolute top-0 -left-0.5 hidden h-full w-0.5 bg-hairline lg:block"
+                    >
+                      <span
+                        key={active}
+                        className={`block h-full w-full origin-top bg-primary ${
+                          autoplay ? "tour-progress" : ""
+                        }`}
+                        style={
+                          autoplay
+                            ? {
+                                animationName: "grow-y",
+                                animationDuration: `${ADVANCE_MS}ms`,
+                                animationPlayState: paused ? "paused" : "running",
+                              }
+                            : undefined
+                        }
+                        onAnimationEnd={next}
+                      />
+                    </span>
+                  ) : null}
+                </button>
+              );
+            })}
+          </div>
+
+          <div>
+            <p className="mb-5 text-base leading-relaxed text-muted-foreground lg:hidden">
+              {current.body}
+            </p>
             <div
-              key={f.tag}
-              className="group border-r border-b border-hairline bg-background p-7 transition-colors hover:bg-muted/60"
+              id="feature-panel"
+              role="tabpanel"
+              aria-labelledby={`tab-${current.id}`}
+              className="overflow-hidden rounded-xl border border-navy-border bg-app text-white shadow-[0_30px_80px_-30px_rgba(15,23,42,0.55)]"
             >
-              <div className="flex items-center justify-between">
-                <span className="font-mono text-xs tracking-widest text-primary">
-                  {f.tag}
+              <div className="flex items-center justify-between border-b border-white/8 px-5 py-3">
+                <span className="text-sm font-semibold">{current.screen}</span>
+                <span className="text-xs text-navy-foreground/55">
+                  Harbor City Police Department
                 </span>
-                <f.icon className="h-5 w-5 text-foreground/40" strokeWidth={1.5} />
               </div>
-              <h3 className="mt-5 text-lg font-semibold tracking-tight text-foreground">
-                {f.title}
-              </h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
-                {f.body}
-              </p>
+              <div key={current.id} className="min-h-[430px] p-4 sm:p-6">
+                <current.Vignette />
+              </div>
+              {/* Mobile progress — the desktop bar lives on the active tab */}
+              <div className="h-0.5 bg-white/8 lg:hidden">
+                {autoplay ? (
+                  <div
+                    key={active}
+                    className="tour-progress h-full bg-primary-bright"
+                    style={{
+                      animationDuration: `${ADVANCE_MS}ms`,
+                      animationPlayState: paused ? "paused" : "running",
+                    }}
+                    onAnimationEnd={next}
+                  />
+                ) : null}
+              </div>
             </div>
-          ))}
+          </div>
         </div>
       </div>
     </section>

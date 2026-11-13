@@ -13,16 +13,14 @@ export default function CTA() {
           backgroundSize: "96px 100%",
         }}
       />
-      <div className="relative mx-auto max-w-6xl px-5 py-20 sm:py-24">
+      <div className="relative mx-auto max-w-6xl px-5 py-24 sm:py-28">
         <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
-          <div className="max-w-xl">
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-primary-bright">
-              Get started
-            </div>
-            <h2 className="mt-4 font-display text-3xl font-semibold tracking-tight sm:text-[2.5rem] sm:leading-[1.1]">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold text-primary-bright">Get started</p>
+            <h2 className="mt-3 font-display text-[2rem] leading-[1.1] font-semibold tracking-tight sm:text-5xl sm:leading-[1.05]">
               Retire the armory spreadsheet
             </h2>
-            <p className="mt-4 leading-relaxed text-navy-foreground/70">
+            <p className="mt-5 text-lg leading-relaxed text-navy-foreground/80 sm:text-xl">
               See your department&apos;s inventory, custody, and compliance in one
               system. We&apos;ll walk you through it with your own workflow.
             </p>
@@ -32,14 +30,14 @@ export default function CTA() {
               href={site.demoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-md bg-primary-bright px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary"
+              className="group inline-flex items-center gap-2 rounded-md bg-primary-bright px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-primary"
             >
               Book a demo
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
               href={site.signInUrl}
-              className="inline-flex items-center gap-2 rounded-md border border-white/15 px-6 py-3 text-sm font-semibold text-white transition-colors hover:border-white/30"
+              className="inline-flex items-center gap-2 rounded-md border border-white/20 px-6 py-3.5 text-base font-semibold text-white transition-colors hover:border-white/30"
             >
               Sign in
             </a>
