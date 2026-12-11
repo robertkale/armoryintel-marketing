@@ -24,7 +24,7 @@ const features = [
   {
     id: "checkout",
     title: "Check-out & check-in",
-    body: "Scan, pick the officer, capture condition and a signature. Location and time are stamped on the way out and the way in, with supervisor authorization.",
+    body: "Scan, pick the officer, capture condition and a signature. Time and location are stamped on the way out and the way in, with supervisor authorization. Agencies can turn location capture off.",
     screen: "Check Out",
     Vignette: CheckoutVignette,
   },
@@ -45,7 +45,7 @@ const features = [
   {
     id: "audit",
     title: "Audit trail & reporting",
-    body: "Every creation, assignment, checkout, and return logged with who, what, and when. Export chain-of-custody, inventory, qualification, and budget reports to Excel or PDF.",
+    body: "Every creation, assignment, checkout, and return logged with who, what, and when. Export custody history, inventory, qualification, and budget reports to Excel or PDF.",
     screen: "Reports",
     Vignette: AuditVignette,
   },
@@ -78,7 +78,7 @@ export default function Features() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
           eyebrow="What you get"
-          title="One system for the entire armory"
+          title="One system for every asset, from receipt to retirement"
           intro="Everything the armorer, the supervisor, and the auditor need, without the binders, the sign-out sheets, or the master spreadsheet."
         />
 

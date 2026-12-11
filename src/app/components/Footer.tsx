@@ -18,7 +18,7 @@ export default function Footer() {
             Features
           </a>
           <a href="#custody" className="transition-colors hover:text-white">
-            Chain of custody
+            Custody history
           </a>
           <a href="#security" className="transition-colors hover:text-white">
             Security
@@ -40,7 +40,7 @@ export default function Footer() {
 
       <div className="mx-auto max-w-6xl px-5 pb-10 text-sm text-navy-foreground/55">
         © {new Date().getFullYear()}{" "}
-        Armory Intel · Armory &amp; equipment management for law enforcement
+        Armory Intel · Equipment logistics &amp; readiness for law enforcement
       </div>
     </footer>
   );

@@ -65,7 +65,7 @@ export default function Hero() {
       <div className="relative mx-auto max-w-6xl px-5 pt-16 sm:pt-24">
         <div className="max-w-4xl">
           <p className="anim-rise text-base font-medium text-navy-foreground/75">
-            Armory &amp; equipment management for police and sheriff&apos;s
+            Equipment logistics &amp; readiness for police and sheriff&apos;s
             departments
           </p>
 
@@ -81,8 +81,9 @@ export default function Hero() {
             className="anim-rise mt-7 max-w-2xl text-lg leading-relaxed text-pretty text-navy-foreground/80 sm:text-xl"
             style={{ animationDelay: "160ms" }}
           >
-            Track every weapon, accessory, and asset in one place: who has it,
-            where it is, when it&apos;s due back, and an audit-ready history
+            Manage every weapon, vehicle, and piece of gear from receipt to
+            retirement: who has it, whether it&apos;s serviceable, whether
+            they&apos;re qualified to carry it, and an audit-ready history
             behind every move.
           </p>
 

@@ -452,7 +452,7 @@ export function AuditVignette() {
         >
           <FileText className="h-4 w-4 text-danger" />
           <span className="text-[13px] text-white">
-            chain-of-custody_HC-FA-G45-014.pdf
+            custody-history_HC-FA-G45-014.pdf
           </span>
           <span className="text-xs text-navy-foreground/55">3 pages</span>
         </span>
