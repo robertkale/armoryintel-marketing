@@ -416,12 +416,12 @@ export function MaintenanceVignette() {
 /* -------------------------------------------------------------------- Audit */
 
 const log = [
-  ["14:35", "Chief Marcus Lawson", "returned HC-FA-M4-006 · condition Good"],
+  ["14:35", "Chief Diana Lawson", "returned HC-FA-M4-006 · condition Good"],
   ["14:33", "System", "sent qualification reminder to Cpl. Jordan Bishop"],
-  ["14:32", "Chief Marcus Lawson", "checked out HC-FA-G45-014 to Ofc. Ethan Tremblay"],
+  ["14:32", "Chief Diana Lawson", "checked out HC-FA-G45-014 to Ofc. Ethan Tremblay"],
   ["14:20", "Lt. William Decker", "assigned HC-EQ-HELM-002 · Training issue"],
-  ["13:58", "Chief Marcus Lawson", "logged maintenance on HC-DD-4101"],
-  ["13:41", "Chief Marcus Lawson", "changed role of Sgt. Dana Ortiz to Armorer"],
+  ["13:58", "Chief Diana Lawson", "logged maintenance on HC-DD-4101"],
+  ["13:41", "Chief Diana Lawson", "changed role of Sgt. Dana Ortiz to Armorer"],
 ];
 
 export function AuditVignette() {

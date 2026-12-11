@@ -5,20 +5,20 @@ import { useInView } from "./useInView";
 
 const pains = [
   {
-    title: "The spreadsheet doesn't scale",
-    body: "One master workbook, a dozen tabs, and whoever forgot to save last. Serial numbers get duplicated, formulas break, and nobody trusts the totals.",
+    title: "Equipment you can't locate",
+    body: "When a rifle, radio, or vehicle leaves the building, the record lives on a sign-out sheet in a binder, if it was written down at all.",
   },
   {
-    title: "No one knows who has what",
-    body: "When a weapon walks out the door, the record lives on a sign-out sheet in a binder, if it was written down at all.",
+    title: "Officers carrying what they're not qualified on",
+    body: "Qualifications lapse silently, and nothing connects an expired rifle qualification to the rifle still assigned to that officer.",
   },
   {
-    title: "Compliance is a fire drill",
-    body: "Qualifications lapse silently and maintenance slips. You find out the week before an audit, not the month before it expires.",
+    title: "Service that slips",
+    body: "Maintenance intervals live in someone's head or a calendar reminder. Overdue items stay in service until something fails.",
   },
   {
-    title: "Reports take days",
-    body: "An inventory or custody report means stitching tabs together by hand, hours of work for a number you should get in one click.",
+    title: "Audits that take days",
+    body: "Answering \"where is it, who had it, and was it serviceable?\" means stitching tabs and binders together by hand.",
   },
 ];
 
@@ -121,8 +121,8 @@ export default function Problem() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
           eyebrow="The problem"
-          title="Most armories run on tools that were never built for them"
-          intro="Excel, paper sign-out sheets, and legacy software. It works, until an audit, an incident, or a new armorer proves it doesn't."
+          title="When an agency can't account for its equipment, it finds out at the worst time"
+          intro="Most departments still run equipment on a master spreadsheet, paper sign-out sheets, and legacy software. It works, until an audit, an incident, or a new armorer proves it doesn't."
         />
 
         <div className="mt-14 grid items-center gap-12 lg:mt-16 lg:grid-cols-[1.15fr_1fr] lg:gap-16">

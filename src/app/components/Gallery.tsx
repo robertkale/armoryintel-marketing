@@ -9,7 +9,7 @@ const shots = [
     height: 982,
     tag: "Inventory",
     title: "Every asset in one searchable list",
-    body: "Weapons, equipment, ammo, and vehicles—filterable by serial number, category, status, assignee, and condition. The whole armory in one place, no tabs to reconcile.",
+    body: "Weapons, equipment, ammo, and vehicles—filterable by serial number, category, status, assignee, and condition. Every asset in one place, no tabs to reconcile.",
   },
   {
     src: "/screens/item-detail.png",

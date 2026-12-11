@@ -16,36 +16,36 @@ const ADVANCE_MS = 8000;
 const features = [
   {
     id: "inventory",
-    title: "Inventory tracking",
-    body: "Weapons, accessories, ammunition, equipment, and vehicles in one place, with serials, barcodes, condition, status, and ownership. Bulk-import straight from your spreadsheet.",
+    title: "Receive & inventory",
+    body: "Weapons, accessories, ammunition, equipment, and vehicles in one place, with serials, barcodes, condition, status, and ownership. Bring your existing records over with a bulk import, or add new items from a photo.",
     screen: "Inventory",
     Vignette: InventoryVignette,
   },
   {
     id: "checkout",
-    title: "Check-out & check-in",
-    body: "Scan, pick the officer, capture condition and a signature. Time and location are stamped on the way out and the way in, with supervisor authorization. Agencies can turn location capture off.",
+    title: "Assign & check out",
+    body: "Issue long-term assignments, with supervisor approval if you want it, or check items out for a shift. Scan, pick the officer, capture condition and a signature. Time and location are stamped on the way out and the way in. Agencies can turn location capture off.",
     screen: "Check Out",
     Vignette: CheckoutVignette,
   },
   {
-    id: "qualifications",
-    title: "Qualification compliance",
-    body: "Every officer's qualifications with validity periods. Expiration warnings and missing-qualification detection get you ahead of lapses instead of behind them.",
-    screen: "Qualifications",
-    Vignette: QualificationsVignette,
-  },
-  {
     id: "maintenance",
-    title: "Maintenance scheduling",
-    body: "Set service intervals per item type by date or mileage. The system flags what's due and overdue and keeps a full maintenance history on every item.",
+    title: "Maintain",
+    body: "Set service intervals per item type by date or mileage. The system flags what's due and overdue, officers can report a problem from the field, and work orders track each repair to resolution, with a full maintenance history on every item.",
     screen: "Maintenance",
     Vignette: MaintenanceVignette,
   },
   {
+    id: "qualifications",
+    title: "Qualify",
+    body: "Every officer's qualifications with validity periods. Expiration warnings, missing-qualification detection, and email digests to the people you choose get you ahead of lapses instead of behind them.",
+    screen: "Qualifications",
+    Vignette: QualificationsVignette,
+  },
+  {
     id: "audit",
-    title: "Audit trail & reporting",
-    body: "Every creation, assignment, checkout, and return logged with who, what, and when. Export custody history, inventory, qualification, and budget reports to Excel or PDF.",
+    title: "Account & retire",
+    body: "Every creation, assignment, checkout, and return logged with who, what, and when. Place items on evidence hold or decommission them without losing their history, and export custody history, inventory, qualification, and budget reports to Excel or PDF.",
     screen: "Reports",
     Vignette: AuditVignette,
   },
@@ -77,9 +77,9 @@ export default function Features() {
     <section id="features" className="border-t border-hairline bg-muted/60">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
-          eyebrow="What you get"
+          eyebrow="The full lifecycle"
           title="One system for every asset, from receipt to retirement"
-          intro="Everything the armorer, the supervisor, and the auditor need, without the binders, the sign-out sheets, or the master spreadsheet."
+          intro="What the armorer, the supervisor, and the auditor need at every stage of an asset's life, in one system instead of binders, sign-out sheets, and a master spreadsheet."
         />
 
         <div
