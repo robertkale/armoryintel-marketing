@@ -18,11 +18,10 @@ export default function CTA() {
           <div className="max-w-2xl">
             <p className="text-sm font-semibold text-primary-bright">Get started</p>
             <h2 className="mt-3 font-display text-[2rem] leading-[1.1] font-semibold tracking-tight sm:text-5xl sm:leading-[1.05]">
-              Retire the armory spreadsheet
+              See your agency&apos;s readiness in one place
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-navy-foreground/80 sm:text-xl">
-              See your department&apos;s inventory, custody, and compliance in one
-              system. We&apos;ll walk you through it with your own workflow.
+              Inventory, custody, maintenance, and qualifications in one system. We&apos;ll walk you through it with your own workflow.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap items-center gap-3">

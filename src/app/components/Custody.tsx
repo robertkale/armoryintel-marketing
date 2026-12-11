@@ -43,7 +43,7 @@ const steps: {
     title: "Return",
     body: "On check-in, record condition and location again. Any change between issue and return is captured automatically.",
     icon: RotateCcw,
-    event: "Checked in by Ofc. Ethan Tremblay",
+    event: "Checked in by Sgt. Dana Ortiz",
     when: "Nov 12 · 17:55",
     detail: "Condition Good · no change since issue",
   },
@@ -53,7 +53,7 @@ const steps: {
     icon: FileText,
     event: "Custody history report exported",
     when: "Nov 13 · 09:10",
-    detail: "By Chief Marcus Lawson · PDF, 3 pages",
+    detail: "By Chief Diana Lawson · PDF, 3 pages",
   },
 ];
 
@@ -79,7 +79,7 @@ export default function Custody() {
       <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
           eyebrow="Custody history"
-          title="A defensible record behind every asset"
+          title="Every handoff on the record"
           intro="From the moment an item is issued to the moment it's returned, Armory Intel keeps a complete, time-stamped history. “Where was this, and who had it?” is always one search away."
         />
 

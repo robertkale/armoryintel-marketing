@@ -73,8 +73,8 @@ export default function Hero() {
             className="anim-rise mt-5 font-display text-[2.6rem] leading-[1.02] font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl"
             style={{ animationDelay: "80ms" }}
           >
-            Your armory belongs in a system of record.{" "}
-            <span className="text-navy-foreground/50">Not a spreadsheet.</span>
+            Every asset accounted for.{" "}
+            <span className="text-navy-foreground/50">Every officer ready.</span>
           </h1>
 
           <p
