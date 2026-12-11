@@ -33,7 +33,7 @@ const steps: {
   },
   {
     title: "Track",
-    body: "Issue location is GPS-stamped and the assignment shows on the dashboard. You always know who holds what, right now.",
+    body: "The assignment shows on the dashboard, with the issue location GPS-stamped unless your agency turns location capture off. You always know who holds what, right now.",
     icon: MapPin,
     event: "On assignment · Patrol, Unit 14",
     when: "06:42 – 17:55",
@@ -49,9 +49,9 @@ const steps: {
   },
   {
     title: "Prove it",
-    body: "Every step is written to the audit log. Pull a chain-of-custody report for any item, any time.",
+    body: "Every step is written to the audit log. Pull a custody history report for any item, any time.",
     icon: FileText,
-    event: "Chain-of-custody report exported",
+    event: "Custody history report exported",
     when: "Nov 13 · 09:10",
     detail: "By Chief Marcus Lawson · PDF, 3 pages",
   },
@@ -78,7 +78,7 @@ export default function Custody() {
     <section id="custody" className="border-t border-hairline">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
         <SectionHeader
-          eyebrow="Chain of custody"
+          eyebrow="Custody history"
           title="A defensible record behind every asset"
           intro="From the moment an item is issued to the moment it's returned, Armory Intel keeps a complete, time-stamped history. “Where was this, and who had it?” is always one search away."
         />
@@ -133,7 +133,7 @@ export default function Custody() {
               <div className="mt-0.5 flex items-center justify-between gap-3">
                 <span className="text-lg font-semibold">Glock 45 Gen6</span>
                 <span className="text-xs font-medium text-navy-foreground/60">
-                  Chain of custody
+                  Custody history
                 </span>
               </div>
             </div>

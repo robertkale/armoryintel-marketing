@@ -1,4 +1,4 @@
-import { Check, Database, Fingerprint, Lock, Minus, Users } from "lucide-react";
+import { Check, Database, Fingerprint, KeyRound, Lock, Minus, Users } from "lucide-react";
 import Reveal from "./Reveal";
 import SectionHeader from "./SectionHeader";
 
@@ -6,7 +6,7 @@ const items = [
   {
     icon: Fingerprint,
     title: "MFA & passkeys",
-    body: "Multi-factor authentication and WebAuthn passkeys protect every account, with lockout after repeated failed sign-ins.",
+    body: "Multi-factor authentication with an authenticator app or a passkey, required by default for new agencies, with lockout after repeated failed sign-ins.",
   },
   {
     icon: Users,
@@ -19,9 +19,14 @@ const items = [
     body: "Your data is tenant-isolated. One department's records are never visible to another.",
   },
   {
+    icon: KeyRound,
+    title: "Encrypted in transit and at rest",
+    body: "TLS on every connection. Databases, backups, and stored files are encrypted at rest with AES-256.",
+  },
+  {
     icon: Lock,
     title: "Audit-ready by design",
-    body: "Comprehensive logging and data-minimized notifications, built with CJIS expectations in mind.",
+    body: "Tamper-evident, hash-chained audit logging and data-minimized notifications, designed with the CJIS Security Policy in mind.",
   },
 ];
 
@@ -64,6 +69,12 @@ export default function Security() {
                 </div>
               </div>
             ))}
+            <p className="text-base leading-relaxed text-muted-foreground sm:col-span-2 lg:col-span-1">
+              Our controls are aligned with the SOC 2 Trust Services Criteria
+              for Security, Availability, and Confidentiality. An independent
+              SOC 2 Type I audit is targeted for 2027, followed by Type II.
+              Ask us for the full security overview.
+            </p>
           </dl>
 
           <Reveal>

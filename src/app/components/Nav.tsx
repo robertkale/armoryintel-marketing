@@ -4,7 +4,7 @@ import { site } from "../site";
 const links = [
   { href: "#problem", label: "Why" },
   { href: "#features", label: "Features" },
-  { href: "#custody", label: "Chain of custody" },
+  { href: "#custody", label: "Custody history" },
   { href: "#security", label: "Security" },
   { href: "/docs", label: "Docs" },
 ];

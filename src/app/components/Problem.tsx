@@ -18,7 +18,7 @@ const pains = [
   },
   {
     title: "Reports take days",
-    body: "An inventory or chain-of-custody report means stitching tabs together by hand, hours of work for a number you should get in one click.",
+    body: "An inventory or custody report means stitching tabs together by hand, hours of work for a number you should get in one click.",
   },
 ];
 
